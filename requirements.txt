@@ -1,0 +1,11 @@
+ultralytics 
+opencv-python 
+psycopg2-binary 
+pandas 
+scikit-learn 
+notebook 
+lapx 
+boto3 
+seaborn 
+minio 
+apache-airflow 
