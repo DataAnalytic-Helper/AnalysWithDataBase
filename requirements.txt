@@ -8,4 +8,6 @@ lapx
 boto3 
 seaborn 
 minio 
-apache-airflow 
+apache-airflow
+requests
+confluent-kafka
